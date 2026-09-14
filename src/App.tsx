@@ -1,5 +1,5 @@
 import React, { Suspense } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
 import { useApp } from './context/AppContext';
 import { Navbar } from './components/Navbar';
@@ -25,7 +25,8 @@ const RouteInitializer: React.FC = () => {
   React.useEffect(() => {
     window.scrollTo(0, 0);
 
-    const path = window.location.pathname;
+    const rawPath = window.location.pathname;
+    const path = rawPath.replace(/\/index\.html$/, '') || '/';
 
     // Dynamically set canonical link
     let canonical = document.querySelector('link[rel="canonical"]');
@@ -164,11 +165,13 @@ const AppContent: React.FC = () => {
         <main className="main-content">
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/index.html" element={<Navigate to="/" replace />} />
             <Route path="/about" element={<About />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/projects/:projectId" element={<ProjectDetail />} />
             <Route path="/services" element={<Services />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
       </Suspense>
