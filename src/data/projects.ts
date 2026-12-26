@@ -302,6 +302,91 @@ export const projectsData: Project[] = [
       "author": "Parth Prajapati",
       "role": "Homeowner, The Terra Canvas"
     }
+  },
+  {
+    "id": "the-grandeur",
+    "title": "The Grandeur",
+    "category": "Residential",
+    "location": "Gujarat, India",
+    "year": "2026",
+    "area": "TBD",
+    "heroImage": "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/THE%20GRANDEUR%20/p_01.png?updatedAt=1798276078949",
+    "overview": "The Grandeur is a contemporary residential project conceived around generous spatial proportions, refined materiality, and a timeless architectural presence. Designed to elevate everyday living, it balances expressive exterior massing with calm, light-filled private interiors.",
+    "concept": "The architectural concept centers on choreographing scale, light, and shadow through bold planar compositions and layered openings. Deep overhangs, transitional terraces, and thoughtfully composed facades frame surrounding views while maintaining climate responsiveness and residential privacy.",
+    "images": [
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/THE%20GRANDEUR%20/p_03.png?updatedAt=1798276078594",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/THE%20GRANDEUR%20/p_04.png?updatedAt=1798276078672",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/THE%20GRANDEUR%20/p_02.png?updatedAt=1798276078811",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/THE%20GRANDEUR%20/p_09.png?updatedAt=1798276080106",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/THE%20GRANDEUR%20/p_05.png?updatedAt=1798276076231",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/THE%20GRANDEUR%20/p_11.png?updatedAt=1798276072656",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/THE%20GRANDEUR%20/p_08.png?updatedAt=1798276059505",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/THE%20GRANDEUR%20/p_06.png?updatedAt=1798276058732",
+    ],
+    "testimonial": null
+  },
+  {
+    "id": "lusso-vita-housing",
+    "title": "Lusso Vita Housing",
+    "category": "Residential",
+    "location": "Gujarat, India",
+    "year": "2026",
+    "area": "TBD",
+    "heroImage": "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/LUSSO%20VITA%20HOUSING/p_10.png?updatedAt=1798275398750",
+    "overview": "Lusso Vita Housing is a modern residential development crafted to bring together architectural elegance, comfortable community living, and functional spatial planning. The design emphasizes cohesive elevations, natural daylight, and inviting shared environments.",
+    "concept": "Guided by rhythmic facade articulation and balanced massing, Lusso Vita Housing organizes living units to optimize cross-ventilation, daylight penetration, and visual privacy. Integrated green pockets and shaded outdoor edges foster a seamless connection between private residences and the collective landscape.",
+    "images": [
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/LUSSO%20VITA%20HOUSING/p_08.png?updatedAt=1798275398917",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/LUSSO%20VITA%20HOUSING/p_09.png?updatedAt=1798275393470",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/LUSSO%20VITA%20HOUSING/p_01.png?updatedAt=1798275388455",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/LUSSO%20VITA%20HOUSING/p_03.png?updatedAt=1798275400162",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/LUSSO%20VITA%20HOUSING/p_02.png?updatedAt=1798275392950",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/LUSSO%20VITA%20HOUSING/p_07.png?updatedAt=1798275386203",
+      "https://ik.imagekit.io/StudioparArc/parArc/RESIDENCIAL%20/LUSSO%20VITA%20HOUSING/p_05.png?updatedAt=1798275385366",
+    ],
+    "testimonial": null
+  },
+  {
+    "id": "sculpture-museum",
+    "title": "Sculpture Museum",
+    "category": "Commercial",
+    "location": "Gujarat, India",
+    "year": "2026",
+    "area": "TBD",
+    "heroImage": "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SCULPTURE%20MUSEUM/p_01.png?updatedAt=1798275664103",
+    "overview": "The Sculpture Museum is a contemporary cultural and exhibition space designed as a serene architectural backdrop for art and form. Through disciplined geometry, controlled natural lighting, and open gallery sequences, the building celebrates the dialogue between sculpture and space.",
+    "concept": "Conceived as a sculptural vessel itself, the museum orchestrates visitor movement through a progression of intimate alcoves and soaring exhibition halls. Filtered daylight and restrained tactile surfaces allow every artwork to command quiet focus while framing shifting vistas across the building.",
+    "images": [
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SCULPTURE%20MUSEUM/p_08.png?updatedAt=1798275657903",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SCULPTURE%20MUSEUM/p_06.png?updatedAt=1798275666830",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SCULPTURE%20MUSEUM/p_07.png?updatedAt=1798275660104",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SCULPTURE%20MUSEUM/p_07.png?updatedAt=1798275660104",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SCULPTURE%20MUSEUM/p_04.png?updatedAt=1798275661814",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SCULPTURE%20MUSEUM/p_05.png?updatedAt=1798275659861",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SCULPTURE%20MUSEUM/p_03.png?updatedAt=1798275658560",
+    ],
+    "testimonial": null
+  },
+  {
+    "id": "sports-complex",
+    "title": "Sports Complex",
+    "category": "Commercial",
+    "location": "Gujarat, India",
+    "year": "2026",
+    "area": "TBD",
+    "heroImage": "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SPORTS%20COMPLEX/p_03.png?updatedAt=1798275207506",
+    "overview": "The Sports Complex is a dynamic commercial and recreational destination engineered for athletic performance, spectator comfort, and community engagement. The architecture pairs bold structural expression with clear circulation and adaptable activity zones.",
+    "concept": "The design integrates expansive clear-span volumes with generous natural ventilation and passive shading strategies to keep interior arenas bright and comfortable year-round. Strong horizontal lines and intuitive indoor-outdoor transitions create an energetic yet organized civic landmark.",
+    "images": [
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SPORTS%20COMPLEX/p_02.png?updatedAt=1798275207585",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SPORTS%20COMPLEX/p_04.png?updatedAt=1798275207588",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SPORTS%20COMPLEX/p_01.png?updatedAt=1798275207558",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SPORTS%20COMPLEX/gram.png?updatedAt=1798275206185",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SPORTS%20COMPLEX/Gemini_Generated_Image_at9fddat9fddat9f.png",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SPORTS%20COMPLEX/Gemini_Generated_Image_8sd9c08sd9c08sd9.png?updatedAt=1798275193838",
+      "https://ik.imagekit.io/StudioparArc/parArc/COMMERCIAL/SPORTS%20COMPLEX/Gemini_Generated_Image_9eh5rs9eh5rs9eh5.png",
+    ],
+    "testimonial": null
   }
 ];
 

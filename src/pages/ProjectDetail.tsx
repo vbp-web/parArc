@@ -53,10 +53,12 @@ export const ProjectDetail: React.FC = () => {
     updateMeta('og:url', `https://www.pararcdesignstudio.in/projects/${project.id}`, true);
     updateMeta('og:title', `${project.title} | parArc Design Studio`, true);
     updateMeta('og:description', description, true);
-    updateMeta('og:image', project.heroImage, true);
+    if (project.heroImage) {
+      updateMeta('og:image', project.heroImage, true);
+      updateMeta('twitter:image', project.heroImage);
+    }
     updateMeta('twitter:title', `${project.title} | parArc Design Studio`);
     updateMeta('twitter:description', description);
-    updateMeta('twitter:image', project.heroImage);
 
     // SEO JSON-LD Schema
     const scriptId = 'project-jsonld';
@@ -78,7 +80,7 @@ export const ProjectDetail: React.FC = () => {
         "url": "https://www.pararcdesignstudio.in"
       },
       "description": project.overview,
-      "image": project.heroImage,
+      ...(project.heroImage ? { "image": project.heroImage } : {}),
       "locationCreated": {
         "@type": "Place",
         "name": project.location
@@ -124,7 +126,13 @@ export const ProjectDetail: React.FC = () => {
       {/* ========== HERO IMAGE ========== */}
       <section className="hero-image-section">
         <div className="hero-image-container fade-in">
-          <img src={getOptimizedImage(project.heroImage, 1600)} alt={project.title} />
+          {project.heroImage ? (
+            <img src={getOptimizedImage(project.heroImage, 1600)} alt={project.title} />
+          ) : (
+            <div className="hero-image-placeholder">
+              <span>Images Coming Soon</span>
+            </div>
+          )}
         </div>
       </section>
 
@@ -266,7 +274,13 @@ export const ProjectDetail: React.FC = () => {
                     style={{ display: 'block' }}
                   >
                     <div className={`project-image-container ${isWide ? 'wide' : 'tall'}`}>
-                      <img src={getOptimizedImage(p.heroImage, 800)} alt={p.title} loading="lazy" />
+                      {p.heroImage ? (
+                        <img src={getOptimizedImage(p.heroImage, 800)} alt={p.title} loading="lazy" />
+                      ) : (
+                        <div className="project-image-placeholder">
+                          <span>Images Coming Soon</span>
+                        </div>
+                      )}
                       <div className="project-overlay">
                         <span style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.2em', display: 'block', marginBottom: '8px' }}>
                           {p.category}

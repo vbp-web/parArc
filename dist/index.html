@@ -2,85 +2,86 @@
 <html lang="en">
 
 <head>
-    <!-- Start Single Page Apps for GitHub Pages -->
-    <script type="text/javascript">
-      // Single Page Apps for GitHub Pages
-      // https://github.com/rafgraph/spa-github-pages
-      // Copyright (c) 2016 Rafael Pedicini, licensed under the MIT License
-      // ----------------------------------------------------------------------
-      (function(l) {
-        // Automatically redirect /index.html to / for clean URLs and SEO
-        if (l.pathname.endsWith('/index.html')) {
-          var cleanPath = l.pathname.replace(/\/index\.html$/, '') || '/';
-          l.replace(l.origin + cleanPath + l.search + l.hash);
-          return;
-        }
+  <!-- Start Single Page Apps for GitHub Pages -->
+  <script type="text/javascript">
+    // Single Page Apps for GitHub Pages
+    // https://github.com/rafgraph/spa-github-pages
+    // Copyright (c) 2016 Rafael Pedicini, licensed under the MIT License
+    // ----------------------------------------------------------------------
+    (function (l) {
+      // Automatically redirect /index.html to / for clean URLs and SEO
+      if (l.pathname.endsWith('/index.html')) {
+        var cleanPath = l.pathname.replace(/\/index\.html$/, '') || '/';
+        l.replace(l.origin + cleanPath + l.search + l.hash);
+        return;
+      }
 
-        // This script checks to see if a redirect is present in the query string,
-        // converts it back into the correct url and adds it to the
-        // browser's history using window.history.replaceState(...),
-        // which will cause the window of the SPA to load the correct route.
-        if (l.search[1] === '/' ) {
-          var decoded = l.search.slice(1).split('&').map(function(s) {
-            return s.replace(/~and~/g, '&')
-          }).join('?');
-          window.history.replaceState(null, null,
-              l.pathname.slice(0, -1) + decoded + l.hash
-          );
-        }
-      }(window.location));
-    </script>
-    <!-- End Single Page Apps for GitHub Pages -->
+      // This script checks to see if a redirect is present in the query string,
+      // converts it back into the correct url and adds it to the
+      // browser's history using window.history.replaceState(...),
+      // which will cause the window of the SPA to load the correct route.
+      if (l.search[1] === '/') {
+        var decoded = l.search.slice(1).split('&').map(function (s) {
+          return s.replace(/~and~/g, '&')
+        }).join('?');
+        window.history.replaceState(null, null,
+          l.pathname.slice(0, -1) + decoded + l.hash
+        );
+      }
+    }(window.location));
+  </script>
+  <!-- End Single Page Apps for GitHub Pages -->
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="parArc Design Studio crafts timeless architecture in Gujarat — residential homes, commercial spaces, interiors &amp; landscapes. Explore our portfolio.">
-    <meta name="author" content="parArc Design Studio">
-    <meta name="geo.region" content="IN-GJ">
-    <meta name="geo.placename" content="Gujarat, India">
-    <meta name="theme-color" content="#18181B">
-    <meta name="google-site-verification" content="YOUR_CODE" />
-    <meta name="keywords" content="Architects in Gujarat, Interior designers in Gandhinagar, Best architecture firm in Ahmedabad, parArc Design Studio, Punit Prajapati, residential architects Kalol, commercial designers Gujarat, landscape architecture India, premium home design Gujarat">
-    <title>parArc Design Studio | Architecture &amp; Design</title>
-    <link rel="canonical" href="https://www.pararcdesignstudio.in/">
-    <link rel="icon" type="image/png" href="/favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="parArc Design Studio crafts timeless architecture in Gujarat — residential homes, commercial spaces, interiors &amp; landscapes. Explore our portfolio.">
+  <meta name="author" content="parArc Design Studio">
+  <meta name="geo.region" content="IN-GJ">
+  <meta name="geo.placename" content="Gujarat, India">
+  <meta name="theme-color" content="#18181B">
+  <meta name="google-site-verification" content="YOUR_CODE" />
+  <meta name="keywords"
+    content="Architects in Gujarat, Interior designers in Gandhinagar, Best architecture firm in Ahmedabad, parArc Design Studio, Punit Prajapati, residential architects Kalol, commercial designers Gujarat, landscape architecture India, premium home design Gujarat">
+  <title>parArc Design Studio | Architecture &amp; Design</title>
+  <link rel="canonical" href="https://www.pararcdesignstudio.in/">
+  <link rel="icon" type="image/png" href="/favicon.png">
 
-    <!-- Open Graph / Social Cards -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="parArc Design Studio | Architecture &amp; Design">
-    <meta property="og:description"
-        content="Creating timeless architectural experiences through precision, creativity, and excellence in residential, commercial, interior, and landscape design.">
-    <meta property="og:url" content="https://www.pararcdesignstudio.in/">
-    <meta property="og:image" content="https://www.pararcdesignstudio.in/PHOTO_1.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:site_name" content="parArc Design Studio">
-    <meta property="og:locale" content="en_IN">
+  <!-- Open Graph / Social Cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="parArc Design Studio | Architecture &amp; Design">
+  <meta property="og:description"
+    content="Creating timeless architectural experiences through precision, creativity, and excellence in residential, commercial, interior, and landscape design.">
+  <meta property="og:url" content="https://www.pararcdesignstudio.in/">
+  <meta property="og:image" content="https://www.pararcdesignstudio.in/PHOTO_1.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="parArc Design Studio">
+  <meta property="og:locale" content="en_IN">
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="parArc Design Studio | Architecture &amp; Design">
-    <meta name="twitter:description"
-        content="Crafting timeless architectural experiences in Gujarat — residential, commercial, interior &amp; landscape design.">
-    <meta name="twitter:image" content="https://www.pararcdesignstudio.in/PHOTO_1.png">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="parArc Design Studio | Architecture &amp; Design">
+  <meta name="twitter:description"
+    content="Crafting timeless architectural experiences in Gujarat — residential, commercial, interior &amp; landscape design.">
+  <meta name="twitter:image" content="https://www.pararcdesignstudio.in/PHOTO_1.png">
 
-    <!-- Google Fonts Preconnect -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <script type="module" crossorigin src="/assets/index-DOKymcnH.js"></script>
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script type="module" crossorigin src="/assets/index-CrOy8VKm.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/vendor-C6jJ8uSt.js">
   <link rel="modulepreload" crossorigin href="/assets/vendor-react-B6rAotZZ.js">
-  <link rel="stylesheet" crossorigin href="/assets/index-CbRH6HXC.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-Dt7aYc6x.css">
   <script type="module">import.meta.url;import("_").catch(()=>1);(async function*(){})().next();if(location.protocol!="file:"){window.__vite_is_modern_browser=true}</script>
   <script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>
 </head>
 
 <body>
-    <div id="root"></div>
+  <div id="root"></div>
 
-    <!-- JSON-LD Structured Data: Architecture Firm -->
-    <script type="application/ld+json">
+  <!-- JSON-LD Structured Data: Architecture Firm -->
+  <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ArchitectFirm",
@@ -152,7 +153,7 @@
     </script>
   <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
   <script nomodule crossorigin id="vite-legacy-polyfill" src="/assets/polyfills-legacy-C0m3hZHT.js"></script>
-  <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-CVC5TskG.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+  <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-CgO23AOR.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
 </body>
 
 </html>
